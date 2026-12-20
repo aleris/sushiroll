@@ -1,13 +1,17 @@
 import { WORLD_H, WORLD_W } from './levels';
 import { Block, Bouncer, LevelTheme, StaticHazard, SushiKind } from './types';
+import meadowBgUrl from '../assets/images/bg_meadow_day_1797685148252.jpg';
+import sunsetBgUrl from '../assets/images/bg_sunset_temple_1797685149000.jpg';
+import nightBgUrl from '../assets/images/bg_lantern_night_1797685149600.jpg';
+import titleKeyartUrl from '../assets/images/title_garden_keyart_1797685146524.jpg';
 
 export const THEME_BACKDROPS: Record<LevelTheme, string> = {
-  meadow: '/src/assets/images/bg_meadow_day_1797685148252.jpg',
-  sunset: '/src/assets/images/bg_sunset_temple_1797685149000.jpg',
-  night: '/src/assets/images/bg_lantern_night_1797685149600.jpg',
+  meadow: meadowBgUrl,
+  sunset: sunsetBgUrl,
+  night: nightBgUrl,
 };
 
-export const TITLE_KEYART_URL = '/src/assets/images/title_garden_keyart_1797685146524.jpg';
+export const TITLE_KEYART_URL = titleKeyartUrl;
 
 const INK = '#2D1E18';
 
