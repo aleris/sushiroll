@@ -1,0 +1,8 @@
+{
+  "name": "Sushi Roll — Aventuri cu Animăluțe",
+  "description": "Un joc 2D de platformă cu animăluțe drăguțe care se rostogolesc și sar peste obstacole pe ecrane statice pentru a culege sushi și a debloca blănițe, fățuci, pălărioare și costume.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
